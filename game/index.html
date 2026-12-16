@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Coral Post — a spot-the-difference dive</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: radial-gradient(1200px 700px at 50% 30%, #0b3a5c 0%, #062238 55%, #031626 100%);
+    font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+    overflow: hidden;
+  }
+  #wrap {
+    height: 100%; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 10px;
+  }
+  canvas {
+    width: min(1280px, 98vw);
+    aspect-ratio: 1280 / 800;
+    border-radius: 18px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(140, 220, 255, 0.18);
+    cursor: crosshair;
+    touch-action: manipulation;
+    user-select: none; -webkit-user-select: none;
+  }
+  #foot {
+    color: rgba(190, 230, 250, 0.75); font-size: 13px; letter-spacing: 0.04em;
+    text-align: center; padding: 0 12px;
+  }
+  #foot b { color: #bfeaff; font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800" aria-label="The Coral Post spot the difference game"></canvas>
+  <div id="foot">Click a difference in <b>either picture</b> &middot; <b>Arrows / WASD</b> move the pearl cursor, <b>Space</b> marks &middot; <b>H</b> hint &middot; <b>P</b> pause &middot; <b>M</b> menu</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
